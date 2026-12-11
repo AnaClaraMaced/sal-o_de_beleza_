@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Salão Luiza – Cabelo, unhas e beleza</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7f9;--surface:#fff;--ink:#3a1830;--muted:#7d5f72;--accent:#b8336a;--accent2:#f2b8d0;--gold:#c9a24a;--line:#efd6e0;--hero:#f8dbe8;--hero2:#fdeee4;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1a0d17;--surface:#2a1726;--ink:#f8e9f0;--muted:#c4a3b6;--accent:#f08ab5;--accent2:#6b2a4d;--gold:#e5c26e;--line:#46283a;--hero:#3a1a31;--hero2:#26121f}}
+:root[data-theme="dark"]{--bg:#1a0d17;--surface:#2a1726;--ink:#f8e9f0;--muted:#c4a3b6;--accent:#f08ab5;--accent2:#6b2a4d;--gold:#e5c26e;--line:#46283a;--hero:#3a1a31;--hero2:#26121f}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+a{color:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);padding-top:env(safe-area-inset-top,0px)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font-family:Gloock,serif;font-size:24px;text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo svg{width:20px;fill:var(--gold)}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;font-size:15px;color:var(--muted)}
+nav a:hover{color:var(--accent)}
+nav .pill{background:var(--ink);color:var(--bg);padding:9px 20px;border-radius:99px;font-weight:600}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--accent),#d9588f);color:#fff;padding:15px 30px;border-radius:99px;text-decoration:none;font-weight:600;box-shadow:0 10px 24px -8px var(--accent);transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--ink);box-shadow:none;margin-left:10px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hero{position:relative;background:linear-gradient(160deg,var(--hero),var(--hero2));border-radius:0 0 60px 60px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(50px);opacity:.7}
+.hero::before{width:380px;height:380px;background:var(--accent2);right:-80px;top:-60px}
+.hero::after{width:260px;height:260px;background:#ffd9b8;left:-60px;bottom:-80px;opacity:.45}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:56px;padding-bottom:70px}
+.tag{display:inline-flex;gap:8px;align-items:center;background:var(--surface);border-radius:99px;padding:7px 16px;font-size:14px;margin-bottom:22px;box-shadow:0 4px 14px rgba(58,24,48,.08)}
+.tag svg{width:14px;fill:var(--gold)}
+.hero h1{font-size:clamp(44px,7vw,84px);margin-bottom:20px}
+.hero p{max-width:440px;color:var(--muted);margin:0 0 30px}
+.fan{position:relative;height:420px}
+.arch{position:absolute;border-radius:999px 999px 24px 24px;background:var(--g);box-shadow:0 24px 40px -14px rgba(58,24,48,.4);display:grid;place-items:center;animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}.arch.main{border:6px solid var(--surface)}
+.spark{position:absolute;fill:var(--gold);animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{transform:scale(.5) rotate(40deg);opacity:.5}}
+@keyframes rise{from{transform:translateY(90px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.arch,.spark,.belt div{animation:none}}
+.belt{overflow:hidden;background:var(--ink);color:var(--bg);padding:16px 0;margin-top:-30px;padding-top:46px;position:relative;z-index:0}
+.belt div{display:flex;gap:44px;white-space:nowrap;width:max-content;animation:run 28s linear infinite;font-family:Gloock,serif;font-size:21px}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:84px 0}
+h2{font-size:clamp(32px,4.6vw,50px);margin-bottom:12px}
+.sub{color:var(--muted);max-width:520px;margin:0 0 38px}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:var(--surface);border:1.5px solid var(--line);border-radius:28px;padding:28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 34px -16px rgba(184,51,106,.4)}
+.card.star{background:linear-gradient(150deg,var(--accent),#7a1f4d);color:#fff;border:0}
+.card.star p{color:#ffe7f1}
+.card h3{font-size:26px;margin-bottom:6px}
+.card p{margin:0 0 18px;color:var(--muted);font-size:15px}
+.card b{font-family:Gloock,serif;font-size:30px;font-weight:400;color:var(--accent)}
+.card.star b{color:#ffe3a8}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tile{border-radius:30px;aspect-ratio:1;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;position:relative;overflow:hidden;background:var(--t);transition:transform .3s}
+.tile:nth-child(even){border-radius:30px 30px 100px 30px}
+.tile:hover{transform:scale(1.03) rotate(-1deg)}
+.hair{position:absolute;left:50%;top:12%;width:52%;height:62%;transform:translateX(-50%);border-radius:50% 50% 22% 22%/38% 38% 12% 12%;background:var(--c);box-shadow:inset 8px 0 14px rgba(255,255,255,.35),0 14px 20px -6px rgba(0,0,0,.3)}.hair u{position:absolute;left:22%;right:22%;top:20%;height:46%;border-radius:50%;background:#f1cdb6}
+.tile span{position:relative;font-weight:600;background:var(--surface);padding:6px 15px;border-radius:99px;align-self:flex-start;font-size:14px}
+.band{background:linear-gradient(160deg,var(--hero),var(--hero2))}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{counter-increment:s;padding-top:18px;border-top:2px solid var(--accent)}
+.step::before{content:counter(s);font-family:Gloock,serif;font-size:42px;color:var(--accent);display:block;line-height:1;margin-bottom:10px}
+.step h3{font-size:21px;margin-bottom:6px}.step p{margin:0;color:var(--muted);font-size:15px}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:220px 220px 30px 30px;background:linear-gradient(160deg,var(--accent2),var(--accent));display:grid;place-items:center;color:#fff;text-align:center;padding:20px;position:relative;box-shadow:14px 14px 0 var(--gold)}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.quote{background:var(--surface);padding:26px;border-radius:26px;border:1.5px solid var(--line)}
+.quote .st{color:var(--gold);letter-spacing:3px}
+.quote p{margin:8px 0 14px}.quote small{color:var(--muted)}
+.cta{background:var(--ink);color:var(--bg);border-radius:48px;padding:72px 28px;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;background:var(--accent);filter:blur(80px);opacity:.5;top:-120px;left:-60px}
+.cta *{position:relative}
+.cta p{margin:0 auto 28px;max-width:420px;opacity:.85}
+.cta .btn{background:var(--accent2);color:#3a1830;box-shadow:none}
+footer{padding:36px 0;text-align:center;color:var(--muted);font-size:14px}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.25);text-decoration:none;font-weight:700;font-size:13px}
+@media (max-width:780px){
+.hero .wrap,.about{grid-template-columns:1fr}
+.grid,.prices{grid-template-columns:1fr 1fr}
+.prices,.quotes{grid-template-columns:1fr}
+.steps{grid-template-columns:1fr 1fr}
+nav a:not(.pill){display:none}
+.fan{height:320px;transform:scale(.78);margin:-30px 0}
+.btn.ghost{margin:10px 0 0}
+section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#"><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>Salão Luiza</a>
+<nav><a href="#servicos">Serviços</a><a href="#estilos">Estilos</a><a href="#sobre">Sobre</a><a class="pill" href="#agendar">Agendar</a></nav>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<div class="tag"><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>Cabelo, unhas e beleza num só lugar</div>
+<h1>Realce a sua beleza do seu jeito</h1>
+<p>Corte, cor, tratamento e unhas com profissionais que ouvem você. Aqui você chega, relaxa e sai se sentindo renovada.</p>
+<a class="btn" href="#agendar">Agendar horário</a><a class="btn ghost" href="#estilos">Ver transformações</a>
+</div>
+<div class="fan" id="fan" aria-hidden="true"></div>
+</div></div>
+<div class="belt" aria-hidden="true"><div id="belt"></div></div>
+
+<section id="servicos"><div class="wrap">
+<h2>Serviços e valores</h2>
+<p class="sub">Valores de exemplo, ela ajusta com os preços reais.</p>
+<div class="prices">
+<div class="card"><h3>Corte feminino</h3><p>Corte pensado para o seu rosto e a sua rotina.</p><b>R$ 70</b></div>
+<div class="card"><h3>Escova e penteado</h3><p>Cabelo alinhado, com brilho e movimento.</p><b>R$ 50</b></div>
+<div class="card star"><h3>Coloração e mechas</h3><p>O mais pedido. Loiros, morenas iluminadas, ruivos e muito mais.</p><b>a partir de R$ 150</b></div>
+<div class="card"><h3>Hidratação e tratamentos</h3><p>Cronograma capilar, reconstrução e selagem.</p><b>R$ 90</b></div>
+<div class="card"><h3>Manicure e pedicure</h3><p>Esmaltação comum ou em gel, com cuidado e capricho.</p><b>R$ 60</b></div>
+<div class="card"><h3>Maquiagem para festas</h3><p>Make e penteado para casamentos, formaturas e eventos.</p><b>a partir de R$ 120</b></div>
+</div>
+</div></section>
+
+<section id="estilos" class="band"><div class="wrap">
+<h2>Transformações que fazem sucesso</h2>
+<p class="sub">Aqui entram as fotos reais dos trabalhos dela, antes e depois. Por enquanto, uma ideia de como fica.</p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Como funciona</h2>
+<p class="sub">Simples e sem pressa.</p>
+<div class="steps">
+<div class="step"><h3>Você chama</h3><p>Manda mensagem no WhatsApp com o que você quer fazer ou uma foto de referência.</p></div>
+<div class="step"><h3>Escolhemos o horário</h3><p>Combinamos o melhor dia e hora para você.</p></div>
+<div class="step"><h3>Hora de relaxar</h3><p>Conversamos sobre o seu cabelo e eu cuido de tudo, com produtos de qualidade.</p></div>
+<div class="step"><h3>Você renovada</h3><p>Você sai se sentindo linda e com dicas para manter o resultado em casa.</p></div>
+</div>
+</div></section>
+
+<section id="sobre" class="band"><div class="wrap about">
+<div class="photo">Foto da Luiza<br>no salão</div>
+<div>
+<h2>Oi, eu sou a Luiza</h2>
+<p class="sub" style="max-width:none;margin-bottom:0">Há 8 anos cuido da beleza de mulheres de todos os estilos. Meu salão é um ambiente tranquilo, com produtos de qualidade e todo o cuidado com a higiene. Quero que você saia daqui se sentindo linda.</p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Quem já passou por aqui</h2>
+<p class="sub">Depoimentos de exemplo.</p>
+<div class="quotes">
+<div class="quote"><div class="st">★★★★★</div><p>Fiz mechas e ficou natural, do jeitinho que eu queria. Atendimento nota 10!</p><small>Camila</small></div>
+<div class="quote"><div class="st">★★★★★</div><p>A Luiza entendeu exatamente o corte que eu queria. Amei o resultado!</p><small>Beatriz</small></div>
+<div class="quote"><div class="st">★★★★★</div><p>Salão lindo e super limpinho. Já marquei a próxima vez.</p><small>Fernanda</small></div>
+</div>
+</div></section>
+
+<section id="agendar" style="padding-top:0"><div class="wrap">
+<div class="cta">
+<h2>Vamos marcar o seu horário?</h2>
+<p>Chame no WhatsApp, conte o que você quer fazer e a gente combina o melhor dia.</p>
+<a class="btn" href="https://wa.me/5511999999999" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">@saloluiza · Suzano, SP · Seg a sáb, 9h às 18h<br>Página de exemplo</div></footer>
+<a class="wa" href="https://wa.me/5511999999999" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">Zap</a>
+
+<script>
+var S='<svg class="spark" viewBox="0 0 24 24" style="width:STpx;left:LT;top:TP;animation-delay:DL"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>';
+var f=document.getElementById('fan');
+var sc='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" style="width:46%;color:#fff"><circle cx="16" cy="48" r="8"/><circle cx="48" cy="48" r="8"/><path d="M21 42L50 6M43 42L14 6"/></svg>';
+var h='<div class="arch" style="--g:linear-gradient(170deg,#f4a3c0,#c9356f);left:0;bottom:0;width:36%;height:60%;--d:.1s"></div>'+
+'<div class="arch" style="--g:linear-gradient(170deg,#ffd9b8,#e29a6b);right:0;bottom:0;width:36%;height:68%;--d:.3s"></div>'+
+'<div class="arch main" style="--g:linear-gradient(170deg,#8e5bd6,#4a1d5e);left:25%;bottom:0;width:50%;height:92%;--d:0s">'+sc+'</div>';
+[[26,'6%','6%','0s'],[18,'88%','12%','.8s'],[14,'2%','52%','1.5s'],[22,'86%','74%','.4s']].forEach(function(s){h+=S.replace('ST',s[0]).replace('LT',s[1]).replace('TP',s[2]).replace('DL',s[3])});
+f.innerHTML=h;
+var w=['Corte','Coloração','Mechas','Escova','Hidratação','Manicure','Maquiagem','Suzano, SP'],b='';
+for(var k=0;k<4;k++)w.forEach(function(x){b+='<span>✦ '+x+'</span>'});
+document.getElementById('belt').innerHTML=b;
+var T=[['Loiro iluminado','#f6dce6','linear-gradient(#f3d58e,#d9a93a)'],
+['Morena com brilho','#d9d4ef','linear-gradient(#6b3a2a,#2d1410)'],
+['Ruivo cobre','#fbd5c9','linear-gradient(#e2733a,#a8401c)'],
+['Platinado','#e3e0f2','linear-gradient(#f4f1ea,#cfcbd6)'],
+['Ombré hair','#f2c4cf','linear-gradient(#3b1f17,#8a5a3c 55%,#e8c88a)'],
+['Rosé fashion','#3a1830','linear-gradient(#f4a3c0,#b8336a)']];
+var g=document.getElementById('grid');
+T.forEach(function(t){var d=document.createElement('div');d.className='tile';d.style.setProperty('--t',t[1]);
+d.innerHTML='<div class="hair" style="--c:'+t[2]+'"><u></u></div><span>'+t[0]+'</span>';g.appendChild(d)});
+</script>
+</body>
+</html>
